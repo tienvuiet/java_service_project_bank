@@ -1,0 +1,36 @@
+2026-06-11 07:13:01 [http-nio-8080-exec-1] INFO  ra.demo.performance - [PERF] CloudinaryFileStorageServiceImpl.storeKycImage [POST /api/v1/account-opening] completed in 3911 ms
+2026-06-11 07:13:01 [http-nio-8080-exec-1] INFO  ra.demo.performance - [PERF] AccountOpeningServiceImpl.openAccount [POST /api/v1/account-opening] completed in 4496 ms
+2026-06-11 07:13:01 [http-nio-8080-exec-1] INFO  ra.demo.performance - [PERF] AccountOpeningController.openAccount [POST /api/v1/account-opening] completed in 4587 ms
+2026-06-11 08:25:34 [http-nio-8080-exec-1] INFO  ra.demo.performance - [PERF] RefreshTokenServiceImpl.createRefreshToken [POST /api/v1/auth/login] completed in 205 ms
+2026-06-11 08:25:34 [http-nio-8080-exec-1] INFO  ra.demo.performance - [PERF] UserServiceImpl.login [POST /api/v1/auth/login] completed in 753 ms
+2026-06-11 08:25:34 [http-nio-8080-exec-1] INFO  ra.demo.performance - [PERF] AuthController.login [POST /api/v1/auth/login] completed in 757 ms
+2026-06-11 08:25:56 [http-nio-8080-exec-6] INFO  ra.demo.performance - [PERF] LogoutServiceImpl.isAccessTokenRevoked [GET /api/v1/users] completed in 750 ms
+2026-06-11 08:25:56 [http-nio-8080-exec-6] INFO  ra.demo.performance - [PERF] AdminUserManagementServiceImpl.getUsers [GET /api/v1/users] completed in 99 ms
+2026-06-11 08:25:56 [http-nio-8080-exec-6] INFO  ra.demo.performance - [PERF] UserManagementController.getUsers [GET /api/v1/users] completed in 101 ms
+2026-06-11 08:29:42 [http-nio-8080-exec-3] INFO  ra.demo.performance - [PERF] LogoutServiceImpl.isAccessTokenRevoked [POST /api/v1/auth/logout] completed in 19 ms
+2026-06-11 08:29:42 [http-nio-8080-exec-3] INFO  ra.demo.performance - [PERF] LogoutServiceImpl.logout [POST /api/v1/auth/logout] completed in 69 ms
+2026-06-11 08:29:42 [http-nio-8080-exec-3] INFO  ra.demo.performance - [PERF] AuthController.logout [POST /api/v1/auth/logout] completed in 82 ms
+2026-06-11 08:33:26 [http-nio-8080-exec-9] INFO  ra.demo.performance - [PERF] RefreshTokenServiceImpl.refreshToken [POST /api/v1/auth/refresh-token] completed in 612 ms
+2026-06-11 08:33:26 [http-nio-8080-exec-9] INFO  ra.demo.performance - [PERF] AuthController.refreshToken [POST /api/v1/auth/refresh-token] completed in 621 ms
+2026-06-11 08:34:46 [http-nio-8080-exec-1] INFO  ra.demo.performance - [PERF] LogoutServiceImpl.isAccessTokenRevoked [GET /api/v1/users] completed in 131 ms
+2026-06-11 09:31:55 [http-nio-8080-exec-2] WARN  ra.demo.performance - [PERF] UserServiceImpl.login [POST /api/v1/auth/login] failed in 158 ms. reason=Sai username hoac password
+2026-06-11 09:31:55 [http-nio-8080-exec-2] WARN  ra.demo.performance - [PERF] AuthController.login [POST /api/v1/auth/login] failed in 171 ms. reason=Sai username hoac password
+2026-06-11 10:21:41 [http-nio-8080-exec-1] INFO  ra.demo.performance - [PERF] RefreshTokenServiceImpl.createRefreshToken [POST /api/v1/auth/login] completed in 87 ms
+2026-06-11 10:21:41 [http-nio-8080-exec-1] INFO  ra.demo.performance - [PERF] UserServiceImpl.login [POST /api/v1/auth/login] completed in 388 ms
+2026-06-11 10:21:41 [http-nio-8080-exec-1] INFO  ra.demo.performance - [PERF] AuthController.login [POST /api/v1/auth/login] completed in 392 ms
+2026-06-11 10:23:27 [http-nio-8080-exec-2] INFO  ra.demo.performance - [PERF] RefreshTokenServiceImpl.createRefreshToken [POST /api/v1/auth/login] completed in 115 ms
+2026-06-11 10:23:27 [http-nio-8080-exec-2] INFO  ra.demo.performance - [PERF] UserServiceImpl.login [POST /api/v1/auth/login] completed in 428 ms
+2026-06-11 10:23:27 [http-nio-8080-exec-2] INFO  ra.demo.performance - [PERF] AuthController.login [POST /api/v1/auth/login] completed in 432 ms
+2026-06-11 13:54:26 [http-nio-8080-exec-2] INFO  ra.demo.performance - [PERF] RefreshTokenServiceImpl.createRefreshToken [POST /api/v1/auth/login] completed in 107 ms
+2026-06-11 13:54:26 [http-nio-8080-exec-2] INFO  ra.demo.performance - [PERF] UserServiceImpl.login [POST /api/v1/auth/login] completed in 547 ms
+2026-06-11 13:54:26 [http-nio-8080-exec-2] INFO  ra.demo.performance - [PERF] AuthController.login [POST /api/v1/auth/login] completed in 552 ms
+2026-06-11 13:55:06 [http-nio-8080-exec-4] WARN  ra.demo.performance - [PERF] LogoutServiceImpl.isAccessTokenRevoked [POST /api/v1/auth/logout] failed in 425 ms. reason=Unable to connect to Redis
+2026-06-11 13:55:13 [http-nio-8080-exec-5] INFO  ra.demo.performance - [PERF] RefreshTokenServiceImpl.createRefreshToken [POST /api/v1/auth/login] completed in 13 ms
+2026-06-11 13:55:13 [http-nio-8080-exec-5] INFO  ra.demo.performance - [PERF] UserServiceImpl.login [POST /api/v1/auth/login] completed in 87 ms
+2026-06-11 13:55:13 [http-nio-8080-exec-5] INFO  ra.demo.performance - [PERF] AuthController.login [POST /api/v1/auth/login] completed in 87 ms
+2026-06-11 13:55:34 [http-nio-8080-exec-6] INFO  ra.demo.performance - [PERF] LogoutServiceImpl.isAccessTokenRevoked [POST /api/v1/auth/logout] completed in 65 ms
+2026-06-11 13:55:34 [http-nio-8080-exec-6] INFO  ra.demo.performance - [PERF] LogoutServiceImpl.logout [POST /api/v1/auth/logout] completed in 13 ms
+2026-06-11 13:55:34 [http-nio-8080-exec-6] INFO  ra.demo.performance - [PERF] AuthController.logout [POST /api/v1/auth/logout] completed in 16 ms
+2026-06-11 13:56:10 [http-nio-8080-exec-7] INFO  ra.demo.performance - [PERF] RefreshTokenServiceImpl.createRefreshToken [POST /api/v1/auth/login] completed in 21 ms
+2026-06-11 13:56:10 [http-nio-8080-exec-7] INFO  ra.demo.performance - [PERF] UserServiceImpl.login [POST /api/v1/auth/login] completed in 94 ms
+2026-06-11 13:56:10 [http-nio-8080-exec-7] INFO  ra.demo.performance - [PERF] AuthController.login [POST /api/v1/auth/login] completed in 94 ms

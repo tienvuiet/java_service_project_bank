@@ -1,0 +1,6 @@
+2026-06-12 11:46:07 [http-nio-8080-exec-4] INFO  ra.demo.audit - [AUDIT] Account 97048573747046 transferred 500000 to Account 97046154552143. transactionCode=TXN-bb8d74fb-69c9-491f-b87a-97a5d6d4a284, transferType=INTERNAL
+2026-06-12 11:55:51 [http-nio-8080-exec-5] WARN  ra.demo.audit - [AUDIT] Transfer failed. sourceAccountId=5, targetAccountId=5, targetAccountNumber=null, amount=500000, reason=Khong duoc chuyen tien tu tai khoan cua user khac
+2026-06-12 11:56:07 [http-nio-8080-exec-9] WARN  ra.demo.audit - [AUDIT] Transfer failed. sourceAccountId=6, targetAccountId=6, targetAccountNumber=null, amount=500000, reason=Khong the chuyen tien cho chinh tai khoan nguon
+2026-06-12 12:20:33 [http-nio-8080-exec-4] WARN  ra.demo.audit - [AUDIT] Transfer failed. sourceAccountId=6, targetAccountId=5, targetAccountNumber=null, amount=500000, reason=PIN giao dich khong duoc de trong
+2026-06-12 12:22:15 [http-nio-8080-exec-6] INFO  ra.demo.audit - [AUDIT] Account 97048573747046 transferred 500000 to Account 97046154552143. transactionCode=TXN-107357c2-72e7-4ffe-9bd2-c67ce56db1a6, transferType=INTERNAL
+2026-06-12 14:25:56 [http-nio-8080-exec-8] INFO  ra.demo.audit - [AUDIT] Account 97048573747046 transferred 500000 to Account 97046154552143. transactionCode=TXN-854ddf75-30a3-456d-a077-345a4a0eb4f7, transferType=INTERNAL

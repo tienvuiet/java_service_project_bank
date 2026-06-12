@@ -1,0 +1,158 @@
+2026-06-12 11:27:25 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 22000 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 11:27:25 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 11:27:31 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-12 11:27:32 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5ef7cca6
+2026-06-12 11:27:32 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-12 11:27:37 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Started SpringSecuritySession15Application in 11.923 seconds (process running for 13.133)
+2026-06-12 11:34:05 [http-nio-8080-exec-4] INFO  ra.demo.security.jwt.JWTProvider - Chuỗi jwt hết hạn
+2026-06-12 11:44:38 [http-nio-8080-exec-1] INFO  ra.demo.security.jwt.JWTProvider - Chuỗi jwt hết hạn
+2026-06-12 12:11:40 [Thread-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-12 12:11:40 [Thread-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-12 12:11:41 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 22000 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 12:11:41 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 12:11:45 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2026-06-12 12:11:46 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6eedbc3e
+2026-06-12 12:11:46 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2026-06-12 12:11:50 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Started SpringSecuritySession15Application in 9.928 seconds (process running for 2667.037)
+2026-06-12 12:11:52 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2026-06-12 12:11:52 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2026-06-12 12:11:52 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 22000 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 12:11:52 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 12:11:54 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Starting...
+2026-06-12 12:11:54 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5e75cf3d
+2026-06-12 12:11:54 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Start completed.
+2026-06-12 12:11:58 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Started SpringSecuritySession15Application in 5.807 seconds (process running for 2674.473)
+2026-06-12 12:18:16 [Thread-9] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Shutdown initiated...
+2026-06-12 12:18:16 [Thread-9] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Shutdown completed.
+2026-06-12 12:18:17 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 22000 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 12:18:17 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 12:18:20 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Starting...
+2026-06-12 12:18:20 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1aea793c
+2026-06-12 12:18:20 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Start completed.
+2026-06-12 12:18:23 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Started SpringSecuritySession15Application in 5.904 seconds (process running for 3059.412)
+2026-06-12 12:18:24 [Thread-13] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Shutdown initiated...
+2026-06-12 12:18:24 [Thread-13] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Shutdown completed.
+2026-06-12 12:18:24 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 22000 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 12:18:24 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 12:18:25 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Starting...
+2026-06-12 12:18:25 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@76ef5846
+2026-06-12 12:18:25 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Start completed.
+2026-06-12 12:18:28 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Started SpringSecuritySession15Application in 3.707 seconds (process running for 3064.732)
+2026-06-12 12:19:25 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Shutdown initiated...
+2026-06-12 12:19:25 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Shutdown completed.
+2026-06-12 12:19:29 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 22084 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 12:19:29 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 12:19:33 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-12 12:19:34 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@734210a5
+2026-06-12 12:19:34 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-12 12:19:40 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Started SpringSecuritySession15Application in 11.742 seconds (process running for 13.038)
+2026-06-12 12:20:06 [http-nio-8080-exec-2] INFO  ra.demo.security.jwt.JWTProvider - Chuỗi jwt hết hạn
+2026-06-12 12:35:16 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-12 12:35:16 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-12 14:24:04 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 22376 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 14:24:04 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 14:24:07 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-12 14:24:08 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@26be8b10
+2026-06-12 14:24:08 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-12 14:24:14 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Started SpringSecuritySession15Application in 11.153 seconds (process running for 12.419)
+2026-06-12 14:25:13 [http-nio-8080-exec-4] INFO  ra.demo.security.jwt.JWTProvider - Chuỗi jwt hết hạn
+2026-06-12 14:33:58 [Thread-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-12 14:33:58 [Thread-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-12 14:33:58 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 22376 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 14:33:58 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 14:34:02 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2026-06-12 14:34:02 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6d9e0f3c
+2026-06-12 14:34:02 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2026-06-12 14:34:05 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Started SpringSecuritySession15Application in 6.426 seconds (process running for 602.769)
+2026-06-12 14:37:57 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2026-06-12 14:37:57 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2026-06-12 14:37:58 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 22376 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 14:37:58 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 14:38:00 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Starting...
+2026-06-12 14:38:00 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4ad60af2
+2026-06-12 14:38:00 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Start completed.
+2026-06-12 14:38:01 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Shutdown initiated...
+2026-06-12 14:38:01 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Shutdown completed.
+2026-06-12 14:38:03 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 22376 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 14:38:03 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 14:38:04 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Starting...
+2026-06-12 14:38:04 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@584f3489
+2026-06-12 14:38:04 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Start completed.
+2026-06-12 14:38:06 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Started SpringSecuritySession15Application in 3.331 seconds (process running for 844.053)
+2026-06-12 14:49:12 [Thread-9] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Shutdown initiated...
+2026-06-12 14:49:13 [Thread-9] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Shutdown completed.
+2026-06-12 14:49:14 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 22376 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 14:49:14 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 14:49:16 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Starting...
+2026-06-12 14:49:16 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1cc1b8e6
+2026-06-12 14:49:16 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Start completed.
+2026-06-12 14:49:20 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Started SpringSecuritySession15Application in 6.094 seconds (process running for 1518.526)
+2026-06-12 14:57:41 [Thread-16] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Shutdown initiated...
+2026-06-12 14:57:41 [Thread-16] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Shutdown completed.
+2026-06-12 14:57:42 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 22376 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 14:57:42 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 14:57:47 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-6 - Starting...
+2026-06-12 14:57:48 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-6 - Added connection com.mysql.cj.jdbc.ConnectionImpl@769e68ec
+2026-06-12 14:57:48 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-6 - Start completed.
+2026-06-12 14:57:49 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-6 - Shutdown initiated...
+2026-06-12 14:57:49 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-6 - Shutdown completed.
+2026-06-12 14:57:51 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 22376 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 14:57:51 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 14:57:52 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-7 - Starting...
+2026-06-12 14:57:52 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-7 - Added connection com.mysql.cj.jdbc.ConnectionImpl@692d2cf0
+2026-06-12 14:57:52 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-7 - Start completed.
+2026-06-12 14:57:54 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Started SpringSecuritySession15Application in 3.191 seconds (process running for 2032.271)
+2026-06-12 15:02:38 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-7 - Shutdown initiated...
+2026-06-12 15:02:38 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-7 - Shutdown completed.
+2026-06-12 15:02:42 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 7960 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 15:02:42 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 15:02:46 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-12 15:02:46 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2a815dc6
+2026-06-12 15:02:46 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-12 15:02:55 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Started SpringSecuritySession15Application in 13.811 seconds (process running for 15.026)
+2026-06-12 15:05:29 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-12 15:05:29 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-12 15:05:33 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 12116 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 15:05:33 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 15:05:38 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-12 15:05:38 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@556f9808
+2026-06-12 15:05:38 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-12 15:05:50 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Started SpringSecuritySession15Application in 16.916 seconds (process running for 18.289)
+2026-06-12 15:05:58 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-12 15:05:58 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-12 15:06:02 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 18944 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 15:06:02 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 15:06:05 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-12 15:06:06 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1e1ff684
+2026-06-12 15:06:06 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-12 15:06:11 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Started SpringSecuritySession15Application in 9.987 seconds (process running for 11.48)
+2026-06-12 15:28:00 [Thread-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-12 15:28:00 [Thread-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-12 15:28:00 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 18944 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 15:28:00 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 15:28:03 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 18944 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 15:28:03 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 15:28:05 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2026-06-12 15:28:05 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4d615b06
+2026-06-12 15:28:05 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2026-06-12 15:28:08 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Started SpringSecuritySession15Application in 4.685 seconds (process running for 1328.37)
+2026-06-12 15:29:04 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2026-06-12 15:29:04 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2026-06-12 15:29:05 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 18944 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 15:29:05 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 15:29:12 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 18944 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 15:29:12 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 15:29:14 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Starting...
+2026-06-12 15:29:14 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1cfc514
+2026-06-12 15:29:14 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Start completed.
+2026-06-12 15:29:17 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Started SpringSecuritySession15Application in 4.943 seconds (process running for 1397.549)
+2026-06-12 15:30:24 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Shutdown initiated...
+2026-06-12 15:30:24 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Shutdown completed.
+2026-06-12 15:30:41 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Starting SpringSecuritySession15Application using Java 21.0.11 with PID 3492 (D:\java_service\rikkei_bank\build\classes\java\main started by Admin in D:\java_service\rikkei_bank)
+2026-06-12 15:30:41 [restartedMain] INFO  r.d.SpringSecuritySession15Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-12 15:30:45 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-12 15:30:46 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6b1089cb
+2026-06-12 15:30:46 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-12 15:30:52 [restartedMain] INFO  r.d.SpringSecuritySession15Application - Started SpringSecuritySession15Application in 11.482 seconds (process running for 12.875)
+2026-06-12 15:34:10 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-12 15:34:10 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

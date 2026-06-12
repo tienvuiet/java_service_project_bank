@@ -1,0 +1,7 @@
+2026-06-10 15:46:22 [http-nio-8080-exec-4] WARN  ra.demo.audit - [AUDIT] Transfer failed. sourceAccountId=1, targetAccountId=2, targetAccountNumber=null, amount=500000, reason=Tai khoan dich dang bi khoa
+2026-06-10 15:46:52 [http-nio-8080-exec-9] INFO  ra.demo.audit - [AUDIT] Account 97042186338837 transferred 500000 to Account 97041704820935. transactionCode=TXN-470d4570-eeb5-4076-9df4-b325a556a9ab, transferType=INTERNAL
+2026-06-10 15:49:09 [http-nio-8080-exec-6] INFO  ra.demo.audit - [AUDIT] Account 97041704820935 transferred 500000 to Account 97042186338837. transactionCode=TXN-6daee8a8-3908-4c95-b610-d0f3420e1bc9, transferType=INTERNAL
+2026-06-10 15:54:38 [http-nio-8080-exec-5] WARN  ra.demo.audit - [AUDIT] Transfer failed. sourceAccountId=1, targetAccountId=null, targetAccountNumber=97041704820935, amount=500000, reason=transferType chi chap nhan INTERNAL hoac INTERBANK
+2026-06-10 15:54:48 [http-nio-8080-exec-9] INFO  ra.demo.audit - [AUDIT] Account 97042186338837 transferred 500000 to Account 97041704820935. transactionCode=TXN-382205f8-194f-4e02-b1c4-43213a56fd0d, transferType=INTERBANK
+2026-06-10 16:43:30 [http-nio-8080-exec-4] INFO  ra.demo.audit - [AUDIT] Account 97041704820935 transferred 500000 to Account 97042186338837. transactionCode=TXN-af6f2a54-f68d-4966-9e32-5a43f2459929, transferType=INTERNAL
+2026-06-10 16:46:16 [http-nio-8080-exec-6] INFO  ra.demo.audit - [AUDIT] Account 97042186338837 initiated INTERBANK transfer of 500000 to Account 97041704820935. transactionCode=TXN-78f941f3-ea2b-4f41-8e8d-480f525dd041, status=PENDING
